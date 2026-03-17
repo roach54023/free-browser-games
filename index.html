@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Browser Games — Play Instantly, No Download</title>
+  <meta name="description" content="Discover the best free browser games you can play instantly with no download. Idle games, simulation games, clicker games and more — all free, all in your browser." />
+  <meta name="keywords" content="free browser games, idle games, simulation games, play online, no download games, monkey mart, clicker games" />
+  <link rel="canonical" href="https://roach54023.github.io/free-browser-games/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Free Browser Games — Play Instantly, No Download" />
+  <meta property="og:description" content="The best free browser games curated in one place. Play idle, simulation, and clicker games instantly." />
+  <meta property="og:url" content="https://roach54023.github.io/free-browser-games/" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1f2e 0%, #16213e 100%);
+      border-bottom: 1px solid #2d3748;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #68d391, #4fd1c5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: #a0aec0;
+      font-size: 1rem;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .categories {
+      display: flex;
+      gap: 0.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 1.5rem 1rem 0.5rem;
+    }
+
+    .category-tag {
+      background: #2d3748;
+      color: #68d391;
+      border: 1px solid #4a5568;
+      border-radius: 999px;
+      padding: 0.3rem 0.9rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin: 2rem 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #2d3748;
+    }
+
+    .section-title span {
+      color: #68d391;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .game-card {
+      background: #1a202c;
+      border: 1px solid #2d3748;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s, border-color 0.2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .game-card:hover {
+      transform: translateY(-3px);
+      border-color: #68d391;
+    }
+
+    .game-card-thumb {
+      width: 100%;
+      height: 140px;
+      background: linear-gradient(135deg, #2d3748, #4a5568);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+
+    .game-card-body {
+      padding: 1rem;
+    }
+
+    .game-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 0.3rem;
+    }
+
+    .game-card-desc {
+      font-size: 0.82rem;
+      color: #a0aec0;
+      margin-bottom: 0.7rem;
+      line-height: 1.5;
+    }
+
+    .game-card-tags {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      background: #2d3748;
+      color: #68d391;
+      border-radius: 4px;
+      padding: 0.15rem 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .featured-badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #f6ad55, #ed8936);
+      color: #1a202c;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .play-btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      background: linear-gradient(90deg, #48bb78, #38a169);
+      color: white;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.4rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #4a5568;
+      font-size: 0.85rem;
+      border-top: 1px solid #2d3748;
+    }
+
+    footer a { color: #68d391; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 Free Browser Games</h1>
+  <p>Play the best free online games instantly — no download, no install, just click and play.</p>
+</header>
+
+<div class="categories">
+  <span class="category-tag">Idle</span>
+  <span class="category-tag">Simulation</span>
+  <span class="category-tag">Clicker</span>
+  <span class="category-tag">Strategy</span>
+  <span class="category-tag">Casual</span>
+</div>
+
+<main>
+
+  <h2 class="section-title">⭐ <span>Featured</span> — Editor's Picks</h2>
+  <div class="games-grid">
+
+    <a class="game-card" href="https://monkeymarthub.com" target="_blank" rel="noopener">
+      <div class="game-card-thumb">🐒</div>
+      <div class="game-card-body">
+        <div class="featured-badge">🔥 Top Pick</div>
+        <div class="game-card-title">Monkey Mart</div>
+        <div class="game-card-desc">Run a supermarket staffed entirely by monkeys! Harvest bananas, stock shelves, serve customers, and expand your store. Addictive idle simulation with charming pixel art.</div>
+        <div class="game-card-tags">
+          <span class="tag">Idle</span>
+          <span class="tag">Simulation</span>
+          <span class="tag">Free</span>
+        </div>
+        <a class="play-btn" href="https://monkeymarthub.com" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+    <a class="game-card" href="https://neal.fun/infinite-craft/" target="_blank" rel="noopener">
+      <div class="game-card-thumb">⚗️</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Infinite Craft</div>
+        <div class="game-card-desc">Combine elements to craft new ones in this endlessly creative browser game. Start with fire, water, earth, and wind — discover thousands of combinations.</div>
+        <div class="game-card-tags">
+          <span class="tag">Casual</span>
+          <span class="tag">Creative</span>
+          <span class="tag">Free</span>
+        </div>
+        <a class="play-btn" href="https://neal.fun/infinite-craft/" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+    <a class="game-card" href="https://orteil.dashnet.org/cookieclicker/" target="_blank" rel="noopener">
+      <div class="game-card-thumb">🍪</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Cookie Clicker</div>
+        <div class="game-card-desc">The original idle clicker that started it all. Click cookies, buy upgrades, and build a cookie empire. A timeless classic that's still incredibly satisfying.</div>
+        <div class="game-card-tags">
+          <span class="tag">Clicker</span>
+          <span class="tag">Idle</span>
+          <span class="tag">Classic</span>
+        </div>
+        <a class="play-btn" href="https://orteil.dashnet.org/cookieclicker/" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+  </div>
+
+  <h2 class="section-title">🏪 <span>Idle &amp; Simulation</span> Games</h2>
+  <div class="games-grid">
+
+    <a class="game-card" href="https://monkeymarthub.com/monkey-mart-unblocked.html" target="_blank" rel="noopener">
+      <div class="game-card-thumb">🐵</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Monkey Mart Unblocked</div>
+        <div class="game-card-desc">Play Monkey Mart unblocked at school or work. Same great supermarket simulation game, accessible anywhere without restrictions.</div>
+        <div class="game-card-tags">
+          <span class="tag">Idle</span>
+          <span class="tag">Unblocked</span>
+        </div>
+        <a class="play-btn" href="https://monkeymarthub.com/monkey-mart-unblocked.html" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+    <a class="game-card" href="https://monkeymarthub.com/monkey-mart-2.html" target="_blank" rel="noopener">
+      <div class="game-card-thumb">🏬</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Monkey Mart 2</div>
+        <div class="game-card-desc">The sequel to the hit idle game. More products, more monkeys, bigger store. Expand your monkey supermarket empire to new heights.</div>
+        <div class="game-card-tags">
+          <span class="tag">Idle</span>
+          <span class="tag">Simulation</span>
+        </div>
+        <a class="play-btn" href="https://monkeymarthub.com/monkey-mart-2.html" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+    <a class="game-card" href="https://www.crazygames.com/game/idle-miner-tycoon" target="_blank" rel="noopener">
+      <div class="game-card-thumb">⛏️</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Idle Miner Tycoon</div>
+        <div class="game-card-desc">Build and manage a mining empire. Hire managers, automate production, and dig deeper for more resources in this satisfying idle tycoon game.</div>
+        <div class="game-card-tags">
+          <span class="tag">Idle</span>
+          <span class="tag">Tycoon</span>
+        </div>
+        <a class="play-btn" href="https://www.crazygames.com/game/idle-miner-tycoon" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+  </div>
+
+  <h2 class="section-title">🖱️ <span>Clicker</span> Games</h2>
+  <div class="games-grid">
+
+    <a class="game-card" href="https://www.crazygames.com/game/clicker-heroes" target="_blank" rel="noopener">
+      <div class="game-card-thumb">⚔️</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Clicker Heroes</div>
+        <div class="game-card-desc">Click to defeat monsters, hire heroes, and progress through hundreds of zones. One of the most polished idle RPG clicker games available free in browser.</div>
+        <div class="game-card-tags">
+          <span class="tag">Clicker</span>
+          <span class="tag">RPG</span>
+          <span class="tag">Idle</span>
+        </div>
+        <a class="play-btn" href="https://www.crazygames.com/game/clicker-heroes" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+    <a class="game-card" href="https://www.crazygames.com/game/adventure-capitalist" target="_blank" rel="noopener">
+      <div class="game-card-thumb">💰</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Adventure Capitalist</div>
+        <div class="game-card-desc">Start with a lemonade stand and build a business empire. Hire managers to automate everything and watch your profits multiply in this classic idle game.</div>
+        <div class="game-card-tags">
+          <span class="tag">Clicker</span>
+          <span class="tag">Tycoon</span>
+        </div>
+        <a class="play-btn" href="https://www.crazygames.com/game/adventure-capitalist" target="_blank" rel="noopener">▶ Play Now</a>
+      </div>
+    </a>
+
+  </div>
+
+  <h2 class="section-title">📖 <span>Guides &amp; Tips</span></h2>
+  <div class="games-grid">
+    <a class="game-card" href="https://monkeymarthub.com/how-to-play-monkey-mart.html" target="_blank" rel="noopener">
+      <div class="game-card-thumb">📘</div>
+      <div class="game-card-body">
+        <div class="game-card-title">How to Play Monkey Mart</div>
+        <div class="game-card-desc">Complete beginner's guide to Monkey Mart. Learn the controls, understand the progression system, and get your supermarket running efficiently from day one.</div>
+        <div class="game-card-tags">
+          <span class="tag">Guide</span>
+          <span class="tag">Beginner</span>
+        </div>
+        <a class="play-btn" href="https://monkeymarthub.com/how-to-play-monkey-mart.html" target="_blank" rel="noopener">📖 Read Guide</a>
+      </div>
+    </a>
+    <a class="game-card" href="https://monkeymarthub.com/monkey-mart-tips.html" target="_blank" rel="noopener">
+      <div class="game-card-thumb">💡</div>
+      <div class="game-card-body">
+        <div class="game-card-title">Monkey Mart Tips &amp; Tricks</div>
+        <div class="game-card-desc">Advanced strategies to maximize your monkey supermarket profits. Upgrade order, automation tips, and secrets to unlock everything faster.</div>
+        <div class="game-card-tags">
+          <span class="tag">Tips</span>
+          <span class="tag">Advanced</span>
+        </div>
+        <a class="play-btn" href="https://monkeymarthub.com/monkey-mart-tips.html" target="_blank" rel="noopener">📖 Read Tips</a>
+      </div>
+    </a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Free Browser Games Directory · Curated with ❤️ for idle game fans</p>
+  <p style="margin-top:0.5rem;">
+    <a href="https://monkeymarthub.com">MonkeyMartHub</a> ·
+    All games are free to play · No download required
+  </p>
+</footer>
+
+</body>
+</html>
